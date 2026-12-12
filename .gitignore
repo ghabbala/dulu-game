@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Build output (recreate with build_windows.bat)
+build/
+dist/
+installer/
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
